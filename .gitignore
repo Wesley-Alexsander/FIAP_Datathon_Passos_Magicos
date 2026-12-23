@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+.streamlit/secrets.toml
+BASE_DE_DADOS*.xlsx
+*.csv
+!template_*.csv
+model_risco_defasagem.pkl
+model_risco_defasagem.metadata.json
