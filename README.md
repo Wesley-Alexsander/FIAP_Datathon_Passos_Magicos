@@ -1,6 +1,6 @@
 # Datathon Passos Mágicos: risco de defasagem escolar
 
-Datathon da Fase 5 da pós-graduação em Data Analytics da FIAP (POSTECH), feito em grupo. O repositório do grupo é [mtshto/TechChallenge-Fase5-Datathon](https://github.com/mtshto/TechChallenge-Fase5-Datathon).
+Datathon da Fase 5 da pós-graduação em Data Analytics da FIAP (POSTECH), feito em grupo por Isabella, Matheus, Tiago e Wesley. O repositório do grupo é [mtshto/TechChallenge-Fase5-Datathon](https://github.com/mtshto/TechChallenge-Fase5-Datathon).
 
 > **Dados dos alunos:** a planilha PEDE não está neste repositório. Mesmo sem nomes, ela traz data de nascimento, escola e avaliações de crianças e adolescentes. As saídas do notebook que listavam registros individuais também foram retiradas.
 
